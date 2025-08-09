@@ -21,14 +21,14 @@
         .card {
             border: none;
             border-radius: 15px;
-            padding: 20px;
-            background: white;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
             transition: transform 0.25s, box-shadow 0.25s;
+            background: white;
         }
         .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            transform: translateY(-8px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
         }
         .card-title {
             font-size: 1.3rem;
@@ -37,10 +37,6 @@
         }
         .card-text {
             color: #555;
-        }
-        .program-icon {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
         }
     </style>
 </head>
@@ -58,30 +54,27 @@
     <div class="row g-4" id="programList">
 
         <div class="col-md-4 program-item" data-name="event booking">
-            <a href="Event_Booking/index.html" style="text-decoration:none;">
-                <div class="card">
-                    <div class="program-icon">📅</div>
-                    <h5 class="card-title">Event Booking</h5>
+            <a href="https://my-project-form.vercel.app/" style="text-decoration:none;">
+                <div class="card p-4">
+                    <h5 class="card-title">📅 Event Booking</h5>
                     <p class="card-text">ฟอร์มจองตั๋วกิจกรรม</p>
                 </div>
             </a>
         </div>
 
-        <div class="col-md-4 program-item" data-name="health surey">
-            <a href="Health_Surey/index.html" style="text-decoration:none;">
-                <div class="card">
-                    <div class="program-icon">🏥</div>
-                    <h5 class="card-title">Health Surey</h5>
+        <div class="col-md-4 program-item" data-name="health survey">
+            <a href="https://my-project-form-tbmq.vercel.app/" style="text-decoration:none;">
+                <div class="card p-4">
+                    <h5 class="card-title">🏥 Health Survey</h5>
                     <p class="card-text">แบบสอบถามสุขภาพ</p>
                 </div>
             </a>
         </div>
 
         <div class="col-md-4 program-item" data-name="request transfer">
-            <a href="Request_Transfer/index.html" style="text-decoration:none;">
-                <div class="card">
-                    <div class="program-icon">📑</div>
-                    <h5 class="card-title">Request Transfer</h5>
+            <a href="https://my-project-form-3bw2.vercel.app/" style="text-decoration:none;">
+                <div class="card p-4">
+                    <h5 class="card-title">💳 Request Transfer</h5>
                     <p class="card-text">คำร้องขอโอนย้ายสาขาวิชาต่างคณะ</p>
                 </div>
             </a>
