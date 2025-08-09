@@ -1,0 +1,178 @@
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #dcfce7;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  color: #14532d;
+}
+
+.container {
+  background-color: #fff;
+  border: 1px solid #86efac;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(16,185,129,0.3);
+  max-width: 600px;   /* ขยายกล่องใหญ่ขึ้นสำหรับจอใหญ่ */
+  width: 90%;         /* กินพื้นที่ 90% ของ viewport เพื่อความยืดหยุ่น */
+  padding: 3rem 2.5rem;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #166534;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  letter-spacing: 0.05em;
+  text-shadow: 0 1px 2px rgba(22,101,52,0.5);
+}
+
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: #15803d;
+  font-size: 1rem;
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid #86efac;
+  border-radius: 0.5rem;
+  padding: 0.65rem 1.2rem;
+  font-size: 1rem;
+  color: #14532d;
+  font-family: inherit;
+  transition: all 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+input::placeholder,
+select::placeholder {
+  color: #4b5563;
+  opacity: 1;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px #4ade80;
+  border-color: #4ade80;
+}
+
+button {
+  width: 100%;
+  padding: 0.85rem 0;
+  border-radius: 1.2rem;
+  font-weight: 600;
+  font-size: 1.25rem;
+  background: linear-gradient(90deg, #4ade80 0%, #22c55e 100%);
+  color: #ecfdf5;
+  box-shadow: 0 6px 10px rgba(34,197,94,0.5);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  user-select: none;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #22c55e 0%, #16a34a 100%);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.error-msg {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.3);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background-color: #fff;
+  border-radius: 1.2rem;
+  max-width: 26rem;
+  width: 90%;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 10px 15px rgba(16,185,129,0.3);
+  border: 1px solid #86efac;
+  text-align: center;
+}
+
+.modal-content h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #166534;
+  margin-bottom: 1.3rem;
+  text-shadow: 0 1px 2px rgba(22,101,52,0.5);
+}
+
+.modal-content p {
+  color: #15803d;
+  font-size: 1.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.modal-content button {
+  background: linear-gradient(90deg, #4ade80 0%, #22c55e 100%);
+  color: #ecfdf5;
+  padding: 0.6rem 1.75rem;
+  border-radius: 1.2rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 6px 10px rgba(34,197,94,0.5);
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+}
+
+.modal-content button:hover {
+  background: linear-gradient(90deg, #22c55e 0%, #16a34a 100%);
+}
+
+/* Responsive: ถ้าอยากปรับ font หรือ padding เพิ่มเติมบนจอเล็ก */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 2rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  button {
+    font-size: 1.1rem;
+    padding: 0.75rem 0;
+  }
+}

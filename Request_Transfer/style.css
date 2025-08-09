@@ -1,0 +1,583 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    font-family: 'Sarabun', sans-serif; 
+    line-height: 1.5;
+    font-size: 14px;
+    background: #f8f9fa;
+    color: #000;
+    font-weight: 400;
+}
+
+.buttons {
+    text-align: center;
+    margin: 30px auto 40px auto;
+    max-width: 210mm;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-top: 2px solid #dee2e6;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: 2px solid;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Sarabun', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    min-width: 160px;
+}
+
+.btn-print {
+    background: #1e7e34;
+    color: white;
+    border-color: #1e7e34;
+}
+
+.btn-print:hover {
+    background: #155724;
+    border-color: #155724;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn-reset {
+    background: #bd2130;
+    color: white;
+    border-color: #bd2130;
+}
+
+.btn-reset:hover {
+    background: #a71d2a;
+    border-color: #a71d2a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn-submit {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.btn-submit:hover {
+    background: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.form-container {
+    max-width: 210mm;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    padding: 0;
+    border-radius: 0;
+}
+
+.page {
+    min-height: 297mm;
+    padding: 20mm;
+    position: relative;
+    background: white;
+}
+
+.page:not(:last-child) {
+    border-bottom: 2px dashed #ccc;
+}
+
+.form-number {
+    position: absolute;
+    top: 15mm;
+    left: 20mm;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.page-indicator {
+    position: absolute;
+    top: 15mm;
+    right: 20mm;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.header {
+    text-align: center;
+    margin: 40px 0 30px 0;
+}
+
+.header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 12px;
+    line-height: 1.8;
+    position: relative;
+}
+
+.input-line {
+    border: none;
+    border-bottom: 1px solid #000;
+    background: transparent;
+    font-family: 'Sarabun', sans-serif;
+    font-size: 14px;
+    padding: 2px 5px;
+    margin: 0 3px;
+    outline: none;
+    min-width: 60px;
+}
+
+.input-line:focus {
+    border-bottom: 2px solid #007bff;
+}
+
+.input-line.error {
+    border-bottom: 2px solid #dc3545;
+    background-color: #fff5f5;
+}
+
+.input-line.valid {
+    border-bottom: 2px solid #28a745;
+}
+
+.short-line { min-width: 40px; }
+.medium-line { min-width: 120px; }
+.long-line { min-width: 200px; }
+.full-line { width: 100%; }
+
+.checkbox {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1.5px solid #000;
+    margin: 0 5px;
+    cursor: pointer;
+    vertical-align: text-top;
+    position: relative;
+}
+
+.checkbox.checked::after {
+    content: '✓';
+    position: absolute;
+    top: -3px;
+    left: 1px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.requirements-box {
+    border: 1.5px solid #000;
+    padding: 15px;
+    margin: 20px 0;
+    background: #fafafa;
+}
+
+.requirements-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.requirement-item {
+    margin-bottom: 15px;
+}
+
+.requirement-subtitle {
+    font-weight: 600;
+    text-decoration: underline;
+    margin-bottom: 5px;
+}
+
+.student-signature {
+    text-align: right;
+    margin: 30px 0;
+    position: relative;
+}
+
+.student-signature .number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 600;
+}
+
+.signature-line {
+    display: inline-block;
+    width: 200px;
+    border-bottom: 1px solid #000;
+    margin: 0 10px;
+}
+
+.two-column {
+    display: flex;
+    border: 1.5px solid #000;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+.two-column .column {
+    flex: 1;
+    padding: 8px;
+    text-align: center;
+    border-right: 1.5px solid #000;
+}
+
+.two-column .column:last-child {
+    border-right: none;
+}
+
+.approval-section {
+    border: 1.5px solid #000;
+    margin: 15px 0;
+    padding: 15px;
+    position: relative;
+}
+
+.approval-number {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: white;
+    padding: 0 5px;
+    font-weight: 600;
+}
+
+.approval-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ช่องความคิดเห็นใหม่ - เปลี่ยนจาก dots เป็น textarea */
+.comment-textarea {
+    width: 100%;
+    min-height: 80px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    font-family: 'Sarabun', sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    resize: vertical;
+    background: #fff;
+    color: #333;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.comment-textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.comment-textarea::placeholder {
+    color: #888;
+    font-style: italic;
+}
+
+.signature-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-top: 15px;
+}
+
+.signature-left {
+    flex: 1;
+}
+
+.signature-right {
+    text-align: right;
+}
+
+.notes-section {
+    border: 1.5px solid #000;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.notes-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.notes-section ul {
+    margin-left: 20px;
+}
+
+.notes-section li {
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+.notes-section li div {
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.notes-section strong {
+    font-weight: 600;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 2px;
+    display: block;
+    min-height: 16px;
+}
+
+.success-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.success-modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 30px;
+    border: none;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.success-modal h2 {
+    color: #28a745;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.success-modal p {
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #333;
+}
+
+.modal-close-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.modal-close-btn:hover {
+    background: #218838;
+}
+
+/* ปรับปรุงการแสดงผลเมื่อพิมพ์ */
+@media print {
+    .buttons { 
+        display: none; 
+    }
+    
+    body { 
+        background: white; 
+        font-size: 12px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    .form-container { 
+        box-shadow: none; 
+        margin: 0; 
+        padding: 0; 
+    }
+    
+    .page { 
+        page-break-after: always; 
+        margin: 0; 
+        padding: 15mm;
+        min-height: auto;
+    }
+    
+    .page:last-child { 
+        page-break-after: avoid; 
+    }
+    
+    .error-message { 
+        display: none; 
+    }
+    
+    /* ปรับ comment textarea สำหรับการพิมพ์ */
+    .comment-textarea {
+        border: 1px solid #000;
+        background: transparent;
+        min-height: 60px;
+        line-height: 1.6;
+        font-size: 12px;
+        padding: 8px;
+        resize: none;
+        color: #000;
+        box-shadow: none;
+    }
+    
+    .comment-textarea:focus {
+        border-color: #000;
+        box-shadow: none;
+    }
+    
+    /* ปรับปรุง approval section */
+    .approval-section {
+        border: 2px solid #000;
+        margin: 20px 0;
+        padding: 20px;
+        page-break-inside: avoid;
+    }
+    
+    .approval-title {
+        font-weight: 700;
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+    
+    /* ปรับ signature area สำหรับการพิมพ์ */
+    .signature-area {
+        margin-top: 25px;
+        page-break-inside: avoid;
+    }
+    
+    .signature-line {
+        border-bottom: 2px solid #000;
+        width: 200px;
+        height: 1px;
+    }
+    
+    /* ปรับ input fields ในโหมดพิมพ์ */
+    .input-line {
+        border-bottom: 2px solid #000;
+        background: transparent;
+        font-size: 12px;
+        padding: 3px 5px;
+    }
+    
+    /* ปรับ checkbox ในโหมดพิมพ์ */
+    .checkbox {
+        border: 2px solid #000;
+        width: 14px;
+        height: 14px;
+    }
+    
+    .checkbox.checked::after {
+        font-size: 14px;
+        font-weight: 900;
+        top: -4px;
+        left: 2px;
+    }
+    
+    /* ปรับ requirements box */
+    .requirements-box {
+        border: 2px solid #000;
+        background: #f9f9f9;
+        page-break-inside: avoid;
+    }
+    
+    /* ปรับ notes section */
+    .notes-section {
+        border: 2px solid #000;
+        page-break-inside: avoid;
+    }
+    
+    /* ซ่อน placeholder ในโหมดพิมพ์ */
+    .comment-textarea::placeholder {
+        color: transparent;
+    }
+    
+    /* เพิ่มเส้นสำหรับ textarea ว่าง */
+    .comment-textarea:empty::after {
+        content: "";
+        display: block;
+        height: 60px;
+        background-image: repeating-linear-gradient(
+            transparent,
+            transparent 18px,
+            #ccc 18px,
+            #ccc 19px
+        );
+    }
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .form-container {
+        margin: 0 10px;
+    }
+    
+    .page {
+        padding: 15mm 10mm;
+    }
+    
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .input-line {
+        min-width: auto;
+        width: 100px;
+    }
+    
+    .input-line.full-line {
+        width: 100%;
+    }
+    
+    .signature-area {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    
+    .signature-right {
+        text-align: left;
+    }
+}
+.university-logo-container {
+    text-align: center;  /* จัดกึ่งกลาง */
+    margin-bottom: 10px; /* ระยะห่างโลโก้กับหัวข้อ */
+    margin-top: 20px;    /* ขยับลงจากขอบบนฟอร์ม */
+}
+
+.university-logo {
+    width: 70px;   /* ขนาดโลโก้ */
+    height: auto;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ฟอร์มจองตั๋วกิจกรรม</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="mystyle.css" />
+</head>
+<body class="font-prompt bg-green-100 min-h-screen flex items-center justify-center p-6">
+  <div class="container">
+    <h1>ฟอร์มจองตั๋วกิจกรรม 🎫</h1>
+    <form id="bookingForm" novalidate>
+      <div class="form-group">
+        <label for="name">ชื่อ-นามสกุล</label>
+        <input
+          type="text" id="name" name="name" required autocomplete="name"
+          placeholder="มิตร ชัยบัญชา"
+        />
+        <p id="nameError" class="error-msg hidden"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">เบอร์โทรศัพท์</label>
+        <input
+          type="tel" id="phone" name="phone" required pattern="^0\d{9}$" autocomplete="tel"
+          placeholder="089XXXXXXX"
+        />
+        <p id="phoneError" class="error-msg hidden"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="type">เลือกประเภทตั๋ว</label>
+        <select id="type" name="type" required>
+          <option value="">-- กรุณาเลือกประเภทตั๋ว --</option>
+          <option value="ปกติ">ปกติ</option>
+          <option value="VIP">VIP</option>
+          <option value="Premium">Premium</option>
+        </select>
+        <p id="typeError" class="error-msg hidden"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">จำนวนตั๋ว</label>
+        <input
+          type="number" id="amount" name="amount" required min="1" max="5" autocomplete="off"
+          placeholder="1 - 5 ใบ"
+        />
+        <p id="amountError" class="error-msg hidden"></p>
+      </div>
+
+      <button type="submit">ยืนยันการจอง</button>
+    </form>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>🎉 จองตั๋วสำเร็จ!</h2>
+      <p id="modalMessage"></p>
+      <button id="closeModal">ปิด</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

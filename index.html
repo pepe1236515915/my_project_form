@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📌 โปรแกรมทั้งหมด</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            font-family: "Prompt", sans-serif;
+        }
+        h1 {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .search-box {
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #34495e;
+        }
+        .card-text {
+            color: #555;
+        }
+        .program-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container text-center py-5">
+    <h1 class="mb-4">📌 เลือกโปรแกรมที่ต้องการใช้งาน</h1>
+
+    <!-- กล่องค้นหา -->
+    <div class="search-box">
+        <input type="text" id="searchInput" class="form-control" placeholder="🔍 ค้นหาโปรแกรม...">
+    </div>
+
+    <!-- การ์ดโปรแกรม -->
+    <div class="row g-4" id="programList">
+
+        <div class="col-md-4 program-item" data-name="event booking">
+            <a href="Event_Booking/index.html" style="text-decoration:none;">
+                <div class="card">
+                    <div class="program-icon">📅</div>
+                    <h5 class="card-title">Event Booking</h5>
+                    <p class="card-text">ฟอร์มจองตั๋วกิจกรรม</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4 program-item" data-name="health surey">
+            <a href="Health_Surey/index.html" style="text-decoration:none;">
+                <div class="card">
+                    <div class="program-icon">🏥</div>
+                    <h5 class="card-title">Health Surey</h5>
+                    <p class="card-text">แบบสอบถามสุขภาพ</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4 program-item" data-name="request transfer">
+            <a href="Request_Transfer/index.html" style="text-decoration:none;">
+                <div class="card">
+                    <div class="program-icon">📑</div>
+                    <h5 class="card-title">Request Transfer</h5>
+                    <p class="card-text">คำร้องขอโอนย้ายสาขาวิชาต่างคณะ</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // ฟังก์ชันค้นหา
+    document.getElementById('searchInput').addEventListener('keyup', function() {
+        let keyword = this.value.toLowerCase();
+        document.querySelectorAll('.program-item').forEach(function(item) {
+            let name = item.getAttribute('data-name');
+            item.style.display = name.includes(keyword) ? '' : 'none';
+        });
+    });
+</script>
+
+</body>
+</html>
